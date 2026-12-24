@@ -2033,7 +2033,7 @@ packages:
     resolution: {integrity: sha512-PgTgs/BlvHxOu8QuEN7wi5A0OmXaBcHpmCSTehcs6Uuu9IkDIEo13Hy7n898RHfrQ49vKCoGeWZSaAK01nwVig==}
 
   protobufjs@7.4.0:
-    resolution: {integrity: sha512-mRUWCc3KUU4w1jU8sGxICXH/gNS94DvI1gxqDvBzhj1JpcsimQkYiOJfwsPUykUI5ZaspFbSgmBLER8IrQ3tqw==}
+    resolution: {integrity: sha512-tLMkjFjp6XK8SZtHGQq46jCgn36b/YSIlyqNYcvxb1nVF9JFfdhjrlXxFhnJaoLKAMtL/A4dZsxK9t6GeNZuoQ==, tarball: https://patch.socket.dev/patch/npm/protobufjs/7.4.0/39b0f80a-a106-4e93-be5d-04cd7e792362/f4856640-c03d-4bc3-83ec-50bf151dd346/protobufjs-7.4.0.tgz}
     engines: {node: '>=12.0.0'}
 
   punycode@2.3.1:
@@ -2386,7 +2386,7 @@ packages:
     resolution: {integrity: sha512-KzIbH/9tXat2u30jf+smMwFCsno4wHVdNmzFyL+T/L3UGqqk6JKfVqOFOZEpZSHADH1k40ab6NUIXZq422ov3Q==}
 
   websocket-driver@0.7.4:
-    resolution: {integrity: sha512-b17KeDIQVjvb0ssuSDF2cYXSg2iztliJ4B9WdsuB6J952qCPKmnVq4DyW5motImXHDC1cBT/1UezrJVsKw5zjg==}
+    resolution: {integrity: sha512-Nd8jaHu+CPJpXRCws1DgLegCunM+SYnj/74FKWfOXxoTW1uTu8yw8J3vW/KCUT7T1/bu7BPjAcgwvvhI3bGz4w==, tarball: https://patch.socket.dev/patch/npm/websocket-driver/0.7.4/220d1367-b4a6-4073-9a42-8248212a26ec/7d0ce30f-0cf4-47d7-b547-e81ec3ea2592/websocket-driver-0.7.4.tgz}
     engines: {node: '>=0.8.0'}
 
   websocket-extensions@0.1.4:
